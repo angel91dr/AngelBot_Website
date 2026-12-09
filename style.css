@@ -421,3 +421,18 @@ a {
         gap: 10px;
     }
 }
+
+/* AVATAR ANGELBOT */
+
+.bot-icon {
+    width: 138px;
+    height: 138px;
+    margin: 0 auto 20px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 28px;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    background: var(--surface-light);
+    box-shadow: 0 10px 35px rgba(128, 101, 255, 0.3);
+}
