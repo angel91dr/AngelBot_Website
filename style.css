@@ -436,3 +436,57 @@ a {
     background: var(--surface-light);
     box-shadow: 0 10px 35px rgba(128, 101, 255, 0.3);
 }
+
+/* PAGES LEGALES */
+
+.legal-page {
+    width: min(850px, calc(100% - 40px));
+    margin: 60px auto;
+    line-height: 1.8;
+}
+
+.legal-page h1 {
+    color: #b9a0ff;
+    margin-bottom: 10px;
+}
+
+.legal-page > p {
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.legal-page section {
+    background: var(--surface, #242638);
+    padding: 24px;
+    margin: 20px 0;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.07);
+}
+
+.legal-page h2 {
+    color: #b9a0ff;
+    margin-top: 0;
+}
+
+.legal-page a {
+    color: #b9a0ff;
+    text-decoration: none;
+}
+
+.legal-page a:hover {
+    text-decoration: underline;
+}
+
+.footer a {
+    margin: 0 8px;
+}
+
+@media (max-width: 600px) {
+    .legal-page {
+        margin: 35px auto;
+    }
+
+    .legal-page section {
+        padding: 18px;
+    }
+}
